@@ -19,7 +19,7 @@
     "@siapso/pack-tools": "workspace:*",
     "@siapso/resolver": "workspace:*",
     "ajv": "8.20.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "vite": "8.3.4",
     "yaml": "2.9.1"
   }
